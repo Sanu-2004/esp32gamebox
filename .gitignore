@@ -1,0 +1,7 @@
+/build/
+/sdkconfig
+/sdkconfig.old
+/pixel32.dat
+/pixel32.dat.tmp
+/.tools/
+

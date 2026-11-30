@@ -1,0 +1,28 @@
+menu "PIXEL-32 hardware"
+    config PIXEL_OLED_OFFSET
+        int "SH1106 visible column offset"
+        range 0 4
+        default 2
+
+    config PIXEL_I2C_SLOW
+        bool "Use 100 kHz I2C and slower presentation"
+        default n
+
+    config PIXEL_I2C_INTERNAL_PULLUPS
+        bool "Enable weak internal pull-ups for OLED bring-up"
+        depends on PIXEL_I2C_SLOW
+        default n
+        help
+            Use this setting to diagnose a 100 kHz bus without known-good
+            external pull-ups. Use proper 3.3 V pull-ups for the final wiring.
+
+    config PIXEL_ARENA_KIB
+        int "Internal game arena in KiB"
+        range 16 96
+        default 64
+
+    config PIXEL_SMOKE
+        bool "Open hardware smoke screen on boot"
+        default n
+endmenu
+

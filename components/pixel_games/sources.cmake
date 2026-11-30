@@ -1,0 +1,34 @@
+set(PIXEL_GAME_SOURCES
+    src/registry.c
+    src/snake.c
+    src/blocks.c
+    src/pong.c
+    src/breakout.c
+    src/invaders.c
+    src/pacmaze.c
+    src/flappy.c
+    src/jumper.c
+    src/tiles2048.c
+    src/mines.c
+    src/sokoban.c
+    src/crossing.c
+    src/asteroids.c
+    src/maze.c
+    src/combat.c
+    src/tanks.c
+    src/lander.c
+    src/artillery.c
+    src/vector.c
+    src/descent.c
+    src/horde.c
+    src/raycast.c
+    src/stilltime.c
+    src/portals.c
+    src/echo.c
+    src/abyss.c
+    src/blade.c
+    src/tether.c
+    src/debt.c
+    src/signal.c
+    src/orbital.c
+)
